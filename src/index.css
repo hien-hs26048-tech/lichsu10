@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --parchment-bg: #f9e6ad;
+    --parchment-light: #fdf6df;
+    --parchment-card: #fffaf0;
+    --parchment-subtle: #f4e2b2;
+    --parchment-border: #d9b56c;
+    --ink-primary: #3b1a0c;
+    --ink-secondary: #5c3a21;
+    --accent-maroon: #801812;
+    --accent-maroon-hover: #64110c;
+    --accent-gold: #c98614;
+  }
+
+  html,
+  body {
+    font-family: "Times New Roman", Times, Georgia, serif;
+    background: linear-gradient(180deg, #fdf3d1 0%, #f8e2a2 55%, #f3d27d 100%);
+    background-attachment: fixed;
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.55;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: "Times New Roman", Times, Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-gold-cta {
+  background: linear-gradient(180deg, #efb644 0%, #d28a14 55%, #b46e08 100%);
+  border: 1px solid #965704;
+  box-shadow: 0 2px 5px rgba(102, 56, 4, 0.25), inset 0 1px 0 rgba(255, 246, 209, 0.65);
+}
+
+.btn-gold-cta:hover {
+  background: linear-gradient(180deg, #f3be53 0%, #da931b 55%, #be760b 100%);
+}
+
+.btn-maroon-cta {
+  background: linear-gradient(180deg, #9a241b 0%, #7d1710 100%);
+  border: 1px solid #5c0e09;
+  box-shadow: 0 2px 4px rgba(92, 14, 9, 0.22);
+}
+
+.btn-maroon-cta:hover {
+  background: linear-gradient(180deg, #861c14 0%, #68110b 100%);
+}
+
+.parchment-panel {
+  background: linear-gradient(180deg, #fffcf2 0%, #fdf5dd 100%);
+  border: 1.5px solid #d9b56c;
+  box-shadow: 0 3px 10px rgba(120, 74, 15, 0.1), inset 0 0 0 1px rgba(255, 255, 255, 0.65);
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+  }
+}

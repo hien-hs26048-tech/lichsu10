@@ -1,0 +1,6 @@
+{
+  "name": "SỬ HỌC AI – LỊCH SỬ 10",
+  "description": "Ứng dụng học tập, ôn luyện, thực hành và kiểm tra thử môn Lịch sử 10 cùng Cô Ra AI – Trường THCS, THPT Ngôi Sao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
